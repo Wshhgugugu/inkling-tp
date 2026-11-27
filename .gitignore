@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# generated notebook cells: they embed the package and the commands appended to it (API keys included)
+bundle_cell.txt
+cell.txt
+*.cell.txt
+
+# local notebook-editor automation
+tools/kaggle/
+
+# run outputs
+*.log
+*.pt

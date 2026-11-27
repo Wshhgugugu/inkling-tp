@@ -1,0 +1,7 @@
+# Preinstalled on Kaggle's GPU image. The CUDA kernels are compiled at first use (torch.utils.cpp_extension).
+torch
+safetensors
+tokenizers
+huggingface_hub
+numpy
+Pillow
