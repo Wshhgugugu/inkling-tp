@@ -7,7 +7,7 @@ On the same machine llama.cpp decodes 19.8 tok/s (Q8_K_XL). This engine decodes 
 and 100–112 tok/s on code and math with speculative decoding, at the full 262,144-token context.
 
 > Unofficial; not affiliated with the model's authors. The weights are not part of this repository: `nb.download()`
-> fetches the official checkpoint (`thinkingmachines/Inkling-2-Mini`) from Hugging Face, under its own license.
+> fetches the official checkpoint (`thinkingmachines/Inkling-2-Mini`, Apache-2.0) from Hugging Face.
 
 ## Performance (Kaggle, 2× T4)
 
@@ -119,4 +119,5 @@ Kaggle's GPU image has everything (`requirements.txt`): PyTorch with CUDA, `safe
 
 ## License
 
-MIT for the code in this repository (`LICENSE`). The model weights are under their own license.
+MIT for the code in this repository (`LICENSE`). The model weights are downloaded separately and are under the
+Apache License 2.0, according to their Hugging Face model card.
